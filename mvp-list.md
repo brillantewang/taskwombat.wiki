@@ -7,15 +7,15 @@ Taskbunny is cool.
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
-### Provide task details
+### 5. Provide task details
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
-### Select price & confirm
+### 6. Select price & confirm
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
-### Get assigned a tasker
+### 7. Get assigned a tasker
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
