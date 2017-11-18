@@ -1,5 +1,5 @@
 # MVP List
-Taskbunny is cool.
+TaskBunny, a TaskRabbit clone, is an online app that allows users to find immediate help for everyday tasks such as moving, cleaning, or even standing in line.
 ### 1. New account creation, login, and guest/demo login
 ### 2. A production README
 ### 3. Hosting on Heroku
