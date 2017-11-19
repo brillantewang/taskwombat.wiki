@@ -7,6 +7,7 @@
 ## NavBar
 * `NavBar`
   * Components
+    * `Logo`
     * `SessionButtonsContainer` and `SessionButtons`
       * State: `session`
 
@@ -16,3 +17,7 @@
   * `SplashHead`
     * `SplashHeadButton`
     * `TaskSearch`
+  * `SplashBody`
+    * `SplashBodyItem`
+  * `Footer`
+    * `FooterNav`
