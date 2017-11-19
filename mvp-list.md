@@ -4,7 +4,7 @@ TaskWombat, a TaskRabbit clone, is an online app that allows users to find immed
 ### 2. A production README
 ### 3. Hosting on Heroku
 ### 4. Choose a task
-+ Users can search and choose a task from drop down
++ Users can search and choose a task from drop down on their dashboard
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
