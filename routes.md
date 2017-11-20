@@ -18,5 +18,7 @@
 * `/login`
 * `/signup`
 * `/dashboard`
-
+* `/task_details`
+* `/pick_tasker`
+* `/confirm`
 
