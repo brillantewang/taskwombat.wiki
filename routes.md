@@ -8,4 +8,15 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `
+### `tasks`
+* `GET /api/tasks` - returns relevant tasks
+* `GET /api/tasks/:id` - returns task
+* `POST /api/tasks` - creates a task
+* `DELETE /api/tasks/:id` - removes a task
+---
+## Frontend Routes
+* `/login`
+* `/signup`
+* `/dashboard`
+
+
