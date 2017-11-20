@@ -36,7 +36,14 @@
         email: "john.smith@gmail.com",
         password_digest: "455145515415",
         session_token: "414161611",
-        task_ids: [5, 6, 1, 2]
+        user_task_ids: [5, 6, 1, 2],
+        is_tasker: false,
+        reviews: 0,
+        completed_tasks: 0,
+        percent_positive: null,
+        tasker_description: "",
+        price: null,
+        tasker_task_ids: []
       },
       7: {
         id: 7,
@@ -45,7 +52,14 @@
         email: "kelly.jung@gmail.com",
         password_digest: "455145515415",
         session_token: "414161611",
-        task_ids: [3, 18]
+        task_ids: [3, 18],
+        is_tasker: true,
+        reviews: 91,
+        completed_tasks: 140,
+        percent_positive: "98%",
+        tasker_description: "I can help you with anything.",
+        price: "$55/hr",
+        tasker_task_ids: [18, 3, 19]
       }
     }
   },
