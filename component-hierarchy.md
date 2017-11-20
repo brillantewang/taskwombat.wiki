@@ -13,44 +13,50 @@
 
 **Note**: All other components are rendered inside of `MainPage`
 ## SplashPage
+Route: `/#/`
 * `SplashPage`
   * `SplashHead`
     * `SplashHeadButton`
     * `TaskSearch`
-      * `TaskDropdown`
+      * `TaskDropdownContainer` and `TaskDropdown` (state: tasks)
   * `SplashBody`
     * `SplashBodyItem`
   * `Footer`
     * `FooterNav`
 ## LoginPage
+Route: `/#/login`
 * `LoginPage`
-  * `LoginForm`
+  * `LoginFormContainer` and `LoginForm` (state: errors.login)
     * `Logo`
 ## SignupPage
+Route: `/#/signup`
 * `SignupPage`
   * `SignupForm`
     * `Logo`
 ## Dashboard
+Route: `/#/dashboard`
 * `Dashboard`
   * `TaskSearch`
-    * `TaskDropdown`
-  * `TasksIndex`
+    * `TaskDropdownContainer` and `TasksDropdown` (state: tasks)
+  * `TasksIndexContainer` and `TasksIndex` (state: tasks)
     * `TaskItem`
   * `Footer`
     * `FooterNav`
 ## TaskForm
+Route: `/#/task_details`
 * `TaskForm`
   * `TaskLocationForm`
   * `TaskDescriptionForm`
 ## PickTaskerForm
+Route: `/#/pick_tasker`
 * `PickTaskerForm`
   * `DateAndTimeForm`
     * `DateSelect`
     * `TimeSearch`
     * `TimesDropdown`
-  * `TaskersIndex`
+  * `TaskersIndexContainer` and `TaskersIndex` (state: taskers)
     * `TaskerItem`
 ## ConfirmationForm
+Route: `/#/confirm`
 * `ConfirmationForm`
   * `ConfirmationItem`
-
