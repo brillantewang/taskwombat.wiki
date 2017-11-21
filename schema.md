@@ -9,7 +9,7 @@
 | `created_at`         | datetime  | not null                   |
 | `updated_at`         | datetime  | not null                   |
 | `is_tasker`          | boolean   | not null                   |
-| `reviews`            | integer   |                            |
+| `num_of_reviews`     | integer   |                            |
 | `completed_tasks`    | integer   |                            |
 | `percent_positive`   | integer   |                            |
 | `tasker_description` | string    |                            |
