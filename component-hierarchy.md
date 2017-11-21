@@ -43,20 +43,17 @@ Route: `/#/dashboard`
   * `Footer`
     * `FooterNav`
 ## TaskForm
-Route: `/#/task_details`
-* `TaskForm`
-  * `TaskLocationForm`
-  * `TaskDescriptionForm`
-## PickTaskerForm
-Route: `/#/pick_tasker`
-* `PickTaskerForm`
-  * `DateAndTimeForm`
-    * `DateSelect`
-    * `TimeSearch`
-    * `TimesDropdown`
-  * `TaskersIndexContainer` and `TaskersIndex` (state: taskers)
-    * `TaskerItem`
-## ConfirmationForm
-Route: `/#/confirm`
-* `ConfirmationForm`
-  * `ConfirmationItem`
+Route: `/#/task_form`
+* `TaskFormContainer` and 'TaskForm`
+  * `TaskDetailsForm` (route `/#/task_form/details`)
+    * `TaskLocationForm`
+    * `TaskDescriptionForm`
+  * PickTaskerForm (route `/#task_form/pick_tasker`)
+    * `DateAndTimeForm`
+      * `DateSelect`
+      * `TimeSearch`
+      * `TimesDropdown`
+    * `TaskersIndexContainer` and `TaskersIndex` (state: taskers)
+      * `TaskerItem`
+  * `ConfirmationForm` (route `/#task_form/confirm`)
+    * `ConfirmationItem`
