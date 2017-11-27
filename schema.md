@@ -29,4 +29,4 @@
 | `vehicle_needed  `   | boolean   | not null                   |
 | `user_id`            | integer   | not null, indexed          |
 | `tasker_id`          | integer   | not null, indexed          |
-| `complete`           | boolean   | not null                   |
+| `complete`           | boolean   | not null, default false    |
