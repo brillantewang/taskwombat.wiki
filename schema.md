@@ -27,6 +27,6 @@
 | `location`           | string    | not null                   |
 | `description`        | text      | not null                   |
 | `vehicle_needed  `   | boolean   | not null                   |
-| `user_id`            | integer   | not null                   |
-| `tasker_id`          | integer   | not null                   |
+| `user_id`            | integer   | not null, indexed          |
+| `tasker_id`          | integer   | not null, indexed          |
 | `complete`           | boolean   | not null                   |
