@@ -20,12 +20,12 @@
 | -------------------- | --------- | -------------------------- |
 | `id`                 | integer   | not null, primary key      |
 | `type`               | string    | not null                   |
-| `date`               | string    | not null                   |
-| `time`               | string    | not null                   |
+| `date`               | date      | not null                   |
+| `time`               | time      | not null                   |
 | `created_at`         | datetime  | not null                   |
 | `updated_at`         | datetime  | not null                   |
 | `location`           | string    | not null                   |
-| `description`        | string    | not null                   |
+| `description`        | text      | not null                   |
 | `vehicle_needed  `   | boolean   | not null                   |
 | `user_id`            | integer   | not null                   |
 | `tasker_id`          | integer   | not null                   |
