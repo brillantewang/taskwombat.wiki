@@ -1,4 +1,4 @@
-Welcome to the taskbunny wiki!
+Welcome to the taskwombat wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
